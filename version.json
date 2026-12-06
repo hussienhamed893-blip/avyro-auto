@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "2.3",
-  "apkUrl": "https://raw.githubusercontent.com/hussienhamed893-blip/avyro-auto/main/avyro-auto-whatsapp-v2.3.apk",
-  "notes": "شيلنا سطر آخر حدث، زوّدنا رسالة «مش بيرد» اللي بتتبعت لوحدها، والتحديث التلقائي"
+  "versionCode": 7,
+  "versionName": "2.4",
+  "apkUrl": "https://github.com/hussienhamed893-blip/avyro-auto/releases/download/v2.4/avyro-auto-whatsapp-v2.4.apk",
+  "notes": "رسالة مش بيرد لوحدها، صوت هادي للسؤال، زرار تشغيل/إيقاف من الإشعارات، تحديث تلقائي"
 }
